@@ -1,0 +1,10 @@
+{
+  "name": "ma-soi-legends",
+  "version": "1.0.0",
+  "description": "Ma Sói Legends – game Ma Sói online nhiều người có voice chat",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED",
+  "private": true
+}
